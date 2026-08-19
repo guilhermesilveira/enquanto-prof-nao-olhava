@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#173f38" />
+    <meta name="description" content="Dance enquanto o professor não estiver olhando." />
+    <title>Enquanto o Prof Não Olhava</title>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="game-header">
+        <div>
+          <p class="eyebrow">recreio clandestino apresenta</p>
+          <h1>Enquanto o Prof<br />Não Olhava</h1>
+        </div>
+        <div class="score-card" aria-live="polite">
+          <span>tempo dançando</span>
+          <strong id="score">0,0</strong>
+          <small>segundos</small>
+        </div>
+      </header>
+
+      <section id="game" class="game" aria-label="Sala de aula do jogo">
+        <div class="classroom" aria-hidden="true"></div>
+
+        <div id="teacher" class="teacher is-away" aria-label="Professor de costas">
+          <div class="teacher-arm teacher-arm-left"></div>
+          <div class="teacher-arm teacher-arm-right"></div>
+          <div class="teacher-body"><span class="teacher-collar"></span></div>
+          <div class="teacher-head">
+            <div class="teacher-hair"></div>
+            <div class="teacher-face">
+              <span class="eye eye-left"></span>
+              <span class="eye eye-right"></span>
+              <span class="teacher-nose"></span>
+              <span class="teacher-mouth"></span>
+            </div>
+          </div>
+          <div class="teacher-legs"><span></span><span></span></div>
+        </div>
+
+        <div class="kid kid-1" aria-hidden="true">
+          <span class="kid-arm arm-left"></span><span class="kid-arm arm-right"></span>
+          <span class="kid-body"></span><span class="kid-head"><i></i><b></b><em></em></span>
+        </div>
+        <div class="kid kid-2" aria-hidden="true">
+          <span class="kid-arm arm-left"></span><span class="kid-arm arm-right"></span>
+          <span class="kid-body"></span><span class="kid-head"><i></i><b></b><em></em></span>
+        </div>
+        <div class="kid kid-3" aria-hidden="true">
+          <span class="kid-arm arm-left"></span><span class="kid-arm arm-right"></span>
+          <span class="kid-body"></span><span class="kid-head"><i></i><b></b><em></em></span>
+        </div>
+        <div class="kid kid-4" aria-hidden="true">
+          <span class="kid-arm arm-left"></span><span class="kid-arm arm-right"></span>
+          <span class="kid-body"></span><span class="kid-head"><i></i><b></b><em></em></span>
+        </div>
+
+        <div id="danger" class="danger" aria-live="assertive">ELE OLHOU!</div>
+
+        <div id="intro" class="overlay is-visible">
+          <div class="paper-card">
+            <span class="tape"></span>
+            <p class="stamp">REGRA ÚNICA</p>
+            <h2>Dance escondido.</h2>
+            <p>Segure o botão do mouse para a turma dançar. Solte antes do professor olhar.</p>
+            <button id="start-button" class="primary-button" type="button">ENTRAR NA SALA</button>
+          </div>
+        </div>
+
+        <div id="game-over" class="overlay">
+          <div class="paper-card game-over-card">
+            <span class="tape"></span>
+            <p class="stamp busted">PEGO NO FLAGRA</p>
+            <h2>Todo mundo sentado!</h2>
+            <p>Você dançou por <strong id="final-score">0,0 segundos</strong>.</p>
+            <p class="best-line">Recorde: <strong id="best-score">0,0 segundos</strong></p>
+            <button id="restart-button" class="primary-button" type="button">TENTAR DE NOVO</button>
+          </div>
+        </div>
+      </section>
+
+      <button id="hold-button" class="hold-button" type="button" disabled>
+        <span class="mouse-icon"><i></i></span>
+        <span><strong>SEGURE PARA DANÇAR</strong><small>solte quando ele virar</small></span>
+      </button>
+      <p class="keyboard-hint">Também funciona segurando a barra de espaço.</p>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
